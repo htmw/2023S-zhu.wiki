@@ -1,7 +1,5 @@
 Welcome to the 2023S-zhu wiki!
 
-Sprint 1 - Wiki (CS691)
-
 # Tank-War
 For players who enjoy intense combat and customizable gameplay, Tank Warfare is a 2D graphic game that provides an immersive and engaging experience. Unlike other tank games, Tank Wars introduced ml technology; the game's difficulty increased as the player continued to destroy enemy tanks, and friendly variables were introduced in which the shells of a friend tank destroyed the player's tank. Our app provides an adrenaline-pumping experience that no other tank game can match.
 
