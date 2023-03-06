@@ -3,7 +3,7 @@ Welcome to the 2023S-zhu wiki!
 Sprint 1 - Wiki (CS691)
 
 # Tank-War
-This yet-to-be-named game project plans to finish the game with 2D horizontal boards and introduce ML technology.
+
 
 # Team member
 Xi Zhu only.
