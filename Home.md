@@ -7,6 +7,7 @@ For players who enjoy intense combat and customizable gameplay, Tank Warfare is 
 
 # Team member
 <img src="https://user-images.githubusercontent.com/98485082/223226139-24261abf-72cb-4068-b5bf-e71181a105f4.jpg" width=20% height=20%>
+
 Xi Zhu(xz79622p@pace.edu)
 
 
