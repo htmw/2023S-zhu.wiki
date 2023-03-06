@@ -24,6 +24,11 @@ The photos will be uploaded soon.
 
 # Additional Project Artifacts
 
+## Product Personas
+Persona 1
+Persona 2
+Persona 3
+
 ## User Stories
 
 ## Acceptance Crieria
