@@ -26,12 +26,17 @@ The photos will be uploaded soon.
 
 ## Product Personas
 Persona 1
+
 Persona 2
+
 Persona 3
 
 ## User Stories
+View User Stories Spreadsheet as PDF | Download User Stories as Excel Workbook
 
 ## Acceptance Crieria
+View Acceptance Criteria as PDF | Download Acceptance Criteria as Excel Workbook
 
 ## Application Test Cases
+View Test Cases as PDF | Download Test Cases as Excel Workbook
 
