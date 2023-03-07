@@ -20,22 +20,22 @@ The photos will be uploaded soon.
 
 # CS691 Deliverables
   ## Presentations (Sprint Reviews)
-    ### Sprint 1
+  ### Sprint 1
         1a) Watch Deliverable 1 Presentation Video 
         Download Deliverable 1 Presentation Video 
         1b) Deliverable 1 Presentation Slide as PowerPoint
         Deliverable 1 Presentation Slide as PDF
         4c) MVP Demo
   ## Sprint Burndown Charts and Completed Tasks
-          Sprint 1 Burndown Chart and Completed Tasks
+  Sprint 1 Burndown Chart and Completed Tasks
   ## Team working agreement 
-          Team working agreement as Word Document
-          Team working agreement as PDF
+  Team working agreement as Word Document
+  Team working agreement as PDF
   ## Architecture Diagram
-          Conceptual Diagram
-          Sequence Diagram
-          Class Diagram (UML Diagram)
-          Use Case Diagram
+  Conceptual Diagram
+  Sequence Diagram
+  Class Diagram (UML Diagram)
+  Use Case Diagram
 
 
 # Additional Project Artifacts
