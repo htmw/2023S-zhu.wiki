@@ -19,22 +19,39 @@ The photos will be uploaded soon.
 # Project Name* Final Artifacts
 
 # CS691 Deliverables
+  ## Presentations (Sprint Reviews)
+    ### Sprint 1
+        1a) Watch Deliverable 1 Presentation Video 
+        Download Deliverable 1 Presentation Video 
+        1b) Deliverable 1 Presentation Slide as PowerPoint
+        Deliverable 1 Presentation Slide as PDF
+        4c) MVP Demo
+  ## Sprint Burndown Charts and Completed Tasks
+          Sprint 1 Burndown Chart and Completed Tasks
+  ## Team working agreement 
+          Team working agreement as Word Document
+          Team working agreement as PDF
+  ## Architecture Diagram
+          Conceptual Diagram
+          Sequence Diagram
+          Class Diagram (UML Diagram)
+          Use Case Diagram
+
 
 # Additional Project Artifacts
+  ## Product Personas
+  Persona 1
 
-## Product Personas
-Persona 1
+  Persona 2
 
-Persona 2
+  Persona 3
 
-Persona 3
+  ## User Stories
+  View User Stories Spreadsheet as PDF | Download User Stories as Excel Workbook
 
-## User Stories
-View User Stories Spreadsheet as PDF | Download User Stories as Excel Workbook
+  ## Acceptance Crieria
+  View Acceptance Criteria as PDF | Download Acceptance Criteria as Excel Workbook
 
-## Acceptance Crieria
-View Acceptance Criteria as PDF | Download Acceptance Criteria as Excel Workbook
-
-## Application Test Cases
-View Test Cases as PDF | Download Test Cases as Excel Workbook
+  ## Application Test Cases
+  View Test Cases as PDF | Download Test Cases as Excel Workbook
 
