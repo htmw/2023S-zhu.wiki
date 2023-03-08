@@ -12,7 +12,7 @@ Xi Zhu(xz79622p@pace.edu)
 # Project Design
 
 # Languages and Tools
-![image](https://user-images.githubusercontent.com/98485082/223611845-aec1c57c-89c9-4f9c-aecd-b5c0e191895d.png)
+<img src = "https://user-images.githubusercontent.com/98485082/223611845-aec1c57c-89c9-4f9c-aecd-b5c0e191895d.png" with=300 height=200>
 ![image](https://user-images.githubusercontent.com/98485082/223611931-ce353255-5d4b-44b3-a0b8-b4662fca5718.png)
 ![image](https://user-images.githubusercontent.com/98485082/223611977-60b9af94-45d8-4ba0-9d31-7549c1e24b43.png)
 ![image](https://user-images.githubusercontent.com/98485082/223612003-45360373-eaad-4584-87cb-25c3fa7af300.png)
