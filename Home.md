@@ -46,7 +46,7 @@ Xi Zhu(xz79622p@pace.edu)
 
 # Additional Project Artifacts
   ## Product Personas
-  Persona 1Project Documents/Persona 1.pdf
+  Persona 1[Project Documents/Persona 1.pdf](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Persona%201.pdf)
 
   Persona 2
 
