@@ -12,25 +12,31 @@ Xi Zhu(xz79622p@pace.edu)
 # Project Design
 
 # Languages and Tools
-Languages: Support for multiple languages(English, Chinese, etc.)
-Tools: Python, Unity engine, C++
-The photos will be uploaded soon.
+![image](https://user-images.githubusercontent.com/98485082/223611845-aec1c57c-89c9-4f9c-aecd-b5c0e191895d.png)
+![image](https://user-images.githubusercontent.com/98485082/223611931-ce353255-5d4b-44b3-a0b8-b4662fca5718.png)
+![image](https://user-images.githubusercontent.com/98485082/223611977-60b9af94-45d8-4ba0-9d31-7549c1e24b43.png)
+![image](https://user-images.githubusercontent.com/98485082/223612003-45360373-eaad-4584-87cb-25c3fa7af300.png)
+![image](https://user-images.githubusercontent.com/98485082/223612048-c2741823-a262-40b3-95f2-5c10829a5fa2.png)
+
 
 # Project Name* Final Artifacts
 
 # CS691 Deliverables
   ## Presentations (Sprint Reviews)
   ### Sprint 1
-        1a) Watch Deliverable 1 Presentation Video 
-        Download Deliverable 1 Presentation Video 
-        1b) Deliverable 1 Presentation Slide as PowerPoint
-        Deliverable 1 Presentation Slide as PDF
-        4c) MVP Demo
+  1a) Watch Deliverable 1 Presentation Video 
+  Download Deliverable 1 Presentation Video 
+  1b) Deliverable 1 Presentation Slide as PowerPoint
+  Deliverable 1 Presentation Slide as PDF
+  4c) MVP Demo
+
   ## Sprint Burndown Charts and Completed Tasks
   Sprint 1 Burndown Chart and Completed Tasks
+
   ## Team working agreement 
   Team working agreement as Word Document
   Team working agreement as PDF
+
   ## Architecture Diagram
   Conceptual Diagram
   Sequence Diagram
@@ -40,7 +46,7 @@ The photos will be uploaded soon.
 
 # Additional Project Artifacts
   ## Product Personas
-  Persona 1
+  Persona 1Project Documents/Persona 1.pdf
 
   Persona 2
 
