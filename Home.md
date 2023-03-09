@@ -53,7 +53,7 @@ Xi Zhu(xz79622p@pace.edu)
   [View User Stories Spreadsheet as PDF](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/User%20Stories.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/User%20Stories.xlsx)
 
   ## Acceptance Crieria
-  [View Acceptance Criteria as PDF](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/User%20Stories%20and%20Acceptance%20Crieria.pdf) | [Download Acceptance Criteria as Excel Workbook}(https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/User%20Stories%20and%20Acceptance%20Crieria.xlsx)
+  [View Acceptance Criteria as PDF](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/User%20Stories%20and%20Acceptance%20Crieria.pdf) | [Download Acceptance Criteria as Excel Workbook](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/User%20Stories%20and%20Acceptance%20Crieria.xlsx)
 
   ## Application Test Cases
   [View Test Cases as PDF](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Test%20Cases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Test%20Cases.xlsx)
