@@ -1,7 +1,10 @@
 Welcome to the 2023S-zhu wiki!
 
 # Tank-War
-For players who enjoy intense combat and customizable gameplay, Tank Warfare is a 2D graphic game that provides an immersive and engaging experience. Unlike other tank games, Tank Wars introduced ml technology; the game's difficulty increased as the player continued to destroy enemy tanks, and friendly variables were introduced in which the shells of a friend tank destroyed the player's tank. Our app provides an adrenaline-pumping experience that no other tank game can match.
+
+# Project Description
+
+[View Project Description as PDF](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Project%20Description.pdf) | [Download Project Description as Word Document](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Project%20Description.docx)
 
 # Team member
 <img src="https://user-images.githubusercontent.com/98485082/223226139-24261abf-72cb-4068-b5bf-e71181a105f4.jpg" width=20% height=20%>
@@ -19,14 +22,28 @@ Xi Zhu(xz79622p@pace.edu)
 <img src="https://user-images.githubusercontent.com/98485082/223956290-cad1ccc8-4dde-4890-9e39-174033995ce3.png" width=150 height=150>
 
 
-# Project Name* Final Artifacts
+# Tank War Final Artifacts
+## Final MVP Demo
+   [Watch MVP Demo Video]()
+   [Download MVP Demo Video]()
+
+## Application Manuals
+### Installation Manuals
+[View Installation Manual as PDF]() | [Download Installation Manual as Word Document]()
+
+### API Documentation
+[View API Documentation as PDF]() | [Download API Documentation as Word Document]()
+
+### Tank War Technical Paper
+[View Technical Paper as PDF](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Tech%20Paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Tech%20Paper.docx)
+
 
 # CS691 Deliverables
   ## Presentations (Sprint Reviews)
   ### Sprint 1
-  1a) Watch Deliverable 1 Presentation Video 
+  1a) Watch Deliverable 1 Presentation Video |
   Download Deliverable 1 Presentation Video 
-  1b) Deliverable 1 Presentation Slide as PowerPoint
+  1b) Deliverable 1 Presentation Slide as PowerPoint |
   Deliverable 1 Presentation Slide as PDF
   4c) MVP Demo
 
