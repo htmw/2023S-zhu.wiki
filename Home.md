@@ -47,7 +47,7 @@ Xi Zhu(xz79622p@pace.edu)
   1b) Deliverable 1 Presentation Slide as PowerPoint |
   Deliverable 1 Presentation Slide as PDF
 
-  4c) MVP Demo
+  4c) [MVP Demo](https://youtu.be/GmpB100vSpg)
 
   ## Sprint Burndown Charts and Completed Tasks
   [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2023Szhu/blob/main/Project%20Documents/Sprint%201%20Burndown%20Chart%20and%20Completed%20Tasks.pdf)
