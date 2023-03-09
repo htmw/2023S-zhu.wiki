@@ -1,6 +1,6 @@
 Welcome to the 2023S-zhu wiki!
 
-# Tank-War
+# Tank War - Pace University Capstone Project
 
 # Project Description
 
