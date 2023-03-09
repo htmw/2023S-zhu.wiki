@@ -12,9 +12,10 @@ Xi Zhu(xz79622p@pace.edu)
 # Project Design
 
 # Languages and Tools
-<img src="https://user-images.githubusercontent.com/98485082/223611845-aec1c57c-89c9-4f9c-aecd-b5c0e191895d.png" width=150 height=150>
+<img src="https://user-images.githubusercontent.com/98485082/223955738-452e5d4b-3b90-4d4b-a812-be051cbec8a1.png" width=150 height=150>
 <img src="https://user-images.githubusercontent.com/98485082/223951007-3a2c9a39-362e-44fa-9b4f-1fbd862406a4.png" width=150 height=150>
-
+<img src="https://user-images.githubusercontent.com/98485082/223955851-cb81a53a-7db5-4f9c-b1d2-3de974b04755.png" width=150 height=150>
+<img src="https://user-images.githubusercontent.com/98485082/223956072-d61eb8e4-b656-4c2c-8cc7-5ed6c627c897.png" width=150 height=150>
 
 # Project Name* Final Artifacts
 
