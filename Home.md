@@ -44,10 +44,10 @@ Xi Zhu(xz79622p@pace.edu)
   1a) Watch Deliverable 1 Presentation Video |
   Download Deliverable 1 Presentation Video
 
-  1b) Deliverable 1 Presentation Slide as PowerPoint |
-  Deliverable 1 Presentation Slide as PDF
+  1b) [Deliverable 1 Presentation Slide as PowerPoint](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Deliverable%201%20Presentation%20Slide.pptx) |
+  [Deliverable 1 Presentation Slide as PDF](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Deliverable%201%20Presentation%20Slide.pdf)
 
-  4c) [MVP Demo](https://youtu.be/GmpB100vSpg)
+  4c) [Watch 1 MVP Demo](https://youtu.be/GmpB100vSpg) | [Download 1 MVP Demo](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Sprint%201%20Live%20Demo.mp4)
 
   ## Sprint Burndown Charts and Completed Tasks
   [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2023Szhu/blob/main/Project%20Documents/Sprint%201%20Burndown%20Chart%20and%20Completed%20Tasks.pdf)
