@@ -28,11 +28,11 @@ Xi Zhu(xz79622p@pace.edu)
   4c) MVP Demo
 
   ## Sprint Burndown Charts and Completed Tasks
-  Sprint 1 Burndown Chart and Completed Tasks
+  [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2023Szhu/blob/main/Project%20Documents/Sprint%201%20Burndown%20Chart%20and%20Completed%20Tasks.pdf)
 
   ## Team working agreement 
-  Team working agreement as Word Document
-  Team working agreement as PDF
+  [Team working agreement as Word Document](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Team%20Working%20Agreement.docx)|
+  [Team working agreement as PDF](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Team%20Working%20Agreement.pdf)
 
   ## Architecture Diagram
   Conceptual Diagram
@@ -50,11 +50,11 @@ Xi Zhu(xz79622p@pace.edu)
   [Persona 3](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Persona%203.pdf)
 
   ## User Stories
-  View User Stories Spreadsheet as PDF | Download User Stories as Excel Workbook
+  [View User Stories Spreadsheet as PDF](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/User%20Stories.pdf) | [Download User Stories as Excel Workbook](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/User%20Stories.xlsx)
 
   ## Acceptance Crieria
-  View Acceptance Criteria as PDF | Download Acceptance Criteria as Excel Workbook
+  [View Acceptance Criteria as PDF](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/User%20Stories%20and%20Acceptance%20Crieria.pdf) | [Download Acceptance Criteria as Excel Workbook}(https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/User%20Stories%20and%20Acceptance%20Crieria.xlsx)
 
   ## Application Test Cases
-  View Test Cases as PDF | Download Test Cases as Excel Workbook
+  [View Test Cases as PDF](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Test%20Cases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Test%20Cases.xlsx)
 
