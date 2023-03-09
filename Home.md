@@ -41,9 +41,11 @@ Xi Zhu(xz79622p@pace.edu)
   ## Presentations (Sprint Reviews)
   ### Sprint 1
   1a) Watch Deliverable 1 Presentation Video |
-  Download Deliverable 1 Presentation Video 
+  Download Deliverable 1 Presentation Video
+
   1b) Deliverable 1 Presentation Slide as PowerPoint |
   Deliverable 1 Presentation Slide as PDF
+
   4c) MVP Demo
 
   ## Sprint Burndown Charts and Completed Tasks
