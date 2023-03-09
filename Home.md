@@ -24,8 +24,7 @@ Xi Zhu(xz79622p@pace.edu)
 
 # Tank War Final Artifacts
 ## Final MVP Demo
-   [Watch MVP Demo Video]()
-   [Download MVP Demo Video]()
+   [Watch MVP Demo Video]() | [Download MVP Demo Video]()
 
 ## Application Manuals
 ### Installation Manuals
