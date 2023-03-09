@@ -35,10 +35,13 @@ Xi Zhu(xz79622p@pace.edu)
   [Team working agreement as PDF](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Team%20Working%20Agreement.pdf)
 
   ## Architecture Diagram
-  Conceptual Diagram
-  Sequence Diagram
-  Class Diagram (UML Diagram)
-  Use Case Diagram
+  [Conceptual Diagram](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Conceptual%20Diagram.png)
+
+  [Sequence Diagram](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Sequence%20Diagram.png)
+
+  [Class Diagram (UML Diagram)](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Class%20Diagram.png)
+
+  [Use Case Diagram](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Use%20Case%20Diagram.png)
 
 
 # Additional Project Artifacts
