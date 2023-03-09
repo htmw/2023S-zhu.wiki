@@ -43,11 +43,11 @@ Xi Zhu(xz79622p@pace.edu)
 
 # Additional Project Artifacts
   ## Product Personas
-  Persona 1
+  [Persona 1](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Persona%203.pdf)
 
-  Persona 2
+  [Persona 2](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Persona%202.pdf)
 
-  Persona 3
+  [Persona 3](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Persona%203.pdf)
 
   ## User Stories
   View User Stories Spreadsheet as PDF | Download User Stories as Excel Workbook
