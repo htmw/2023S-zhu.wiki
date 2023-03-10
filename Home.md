@@ -42,7 +42,7 @@ Xi Zhu(xz79622p@pace.edu)
   ## Presentations (Sprint Reviews)
   ### Sprint 1
   1a) [Watch Deliverable 1 Presentation Video](https://youtu.be/fT6G7epAu2A) |
-  [Download Deliverable 1 Presentation Video]()
+  [Download Deliverable 1 Presentation Video](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Deliverable%201%20Presentation%20Video.mp4)
 
   1b) [Deliverable 1 Presentation Slide as PowerPoint](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Deliverable%201%20Presentation%20Slide.pptx) |
   [Deliverable 1 Presentation Slide as PDF](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Deliverable%201%20Presentation%20Slide.pdf)
