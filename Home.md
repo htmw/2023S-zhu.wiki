@@ -52,6 +52,22 @@ Xi Zhu(xz79622p@pace.edu)
   ## Sprint Burndown Charts and Completed Tasks
   [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Sprint%201%20Burndown%20Chart%20and%20Completed%20Tasks.pdf)
 
+# CS692 Deliverables
+  ## Presentations (Sprint Reviews)
+  ### Sprint 2
+  1a) [Watch Deliverable 2 Presentation Video]() |
+  [Download Deliverable 2 Presentation Video]()
+
+  1b) [Deliverable 2 Presentation Slide as PowerPoint]() |
+  [Deliverable 2 Presentation Slide as PDF]()
+
+  4c) [Watch 2 MVP Demo]() | [Download 2 MVP Demo]()
+
+  ## Sprint Burndown Charts and Completed Tasks
+  [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Sprint%201%20Burndown%20Chart%20and%20Completed%20Tasks.pdf)
+
+  [Sprint 2 Burndown Chart and Completed Tasks]()
+
   ## Team working agreement 
   [Team working agreement as Word Document](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Team%20Working%20Agreement.docx)|
   [Team working agreement as PDF](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Team%20Working%20Agreement.pdf)
