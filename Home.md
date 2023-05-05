@@ -49,9 +49,6 @@ Xi Zhu(xz79622p@pace.edu)
 
   4c) [Watch 1 MVP Demo](https://youtu.be/GmpB100vSpg) | [Download 1 MVP Demo](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Sprint%201%20Live%20Demo.mp4)
 
-  ## Sprint Burndown Charts and Completed Tasks
-  [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Sprint%201%20Burndown%20Chart%20and%20Completed%20Tasks.pdf)
-
 # CS692 Deliverables
   ## Presentations (Sprint Reviews)
   ### Sprint 2
