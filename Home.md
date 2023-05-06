@@ -63,7 +63,7 @@ Xi Zhu(xz79622p@pace.edu)
   ## Sprint Burndown Charts and Completed Tasks
   [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Sprint%201%20Burndown%20Chart%20and%20Completed%20Tasks.pdf)
 
-  [Sprint 2 Burndown Chart and Completed Tasks]()
+  [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Sprint%202%20Burndown%20Chart%20and%20Completed%20Tasks.pdf)
 
   ## Team working agreement 
   [Team working agreement as Word Document](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Team%20Working%20Agreement.docx)|
