@@ -65,8 +65,8 @@ Xi Zhu(xz79622p@pace.edu)
   1a) [Watch Deliverable 2 Presentation Video]() |
   [Download Deliverable 2 Presentation Video]()
 
-  1b) [Deliverable 2 Presentation Slide as PowerPoint]() |
-  [Deliverable 2 Presentation Slide as PDF]()
+  1b) [Deliverable 2 Presentation Slide as PowerPoint](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Deliverable%202%20Presentation%20Slide.pptx) |
+  [Deliverable 2 Presentation Slide as PDF](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Deliverable%202%20Presentation%20Slide.pdf)
 
   4c) [Watch 2 MVP Demo](https://youtu.be/RFxMyKje3K0) | [Download 2 MVP Demo](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Final%20MVP%20demo.mp4)
 
