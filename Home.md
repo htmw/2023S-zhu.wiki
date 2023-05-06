@@ -27,6 +27,7 @@ Xi Zhu(xz79622p@pace.edu)
 <img src="https://user-images.githubusercontent.com/98485082/223956072-d61eb8e4-b656-4c2c-8cc7-5ed6c627c897.png" width=150 height=150>
 <img src="https://user-images.githubusercontent.com/98485082/223956290-cad1ccc8-4dde-4890-9e39-174033995ce3.png" width=150 height=150>
 <img src="https://user-images.githubusercontent.com/98485082/236598928-a751f475-5987-4f44-9cac-407002c7494d.png" width=150 height=150>
+<img src="https://user-images.githubusercontent.com/98485082/236598991-55ac7621-fec6-4036-8d3d-8a690e742d5b.png" width=150 height=150>
 
 
 # Tank War Final Artifacts
