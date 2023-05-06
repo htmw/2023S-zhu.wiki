@@ -38,6 +38,9 @@ Xi Zhu(xz79622p@pace.edu)
 ### Installation Manuals
 [View Installation Manual as PDF](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Tank%20War%20Installation%20Manual.pdf) | [Download Installation Manual as Word Document](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Tank%20War%20Installation%20Manual.docx)
 
+### User Guide
+[View User Guide as PDF]() | [Download User Guide as Word Document]()
+
 ### API Documentation
 [View API Documentation as PDF]() | [Download API Documentation as Word Document]()
 
