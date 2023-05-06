@@ -42,7 +42,7 @@ Xi Zhu(xz79622p@pace.edu)
 [View User Guide as PDF](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Tank%20War%20User%20Guide.pdf) | [Download User Guide as Word Document](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Tank%20War%20User%20Guide.docx)
 
 ### API Documentation
-[View API Documentation as PDF]() | [Download API Documentation as Word Document]()
+[View API Documentation as PDF](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Tank%20War%20API%20Document.pdf) | [Download API Documentation as Word Document](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Tank%20War%20API%20Document.docx)
 
 ### Tank War Technical Paper
 [View Technical Paper as PDF](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Tech%20Paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Tech%20Paper.docx)
