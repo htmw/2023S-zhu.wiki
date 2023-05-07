@@ -3,7 +3,7 @@ Welcome to the 2023S-zhu wiki!
 # Tank War - Pace University Capstone Project
 
 # Project Description
-
+Tank War offers a unique experience to players by allowing them to pick up in-game items, change their custom look, fight with escalating Al opponents, and develop different strategies against different levels. 
 [View Project Description as PDF](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Project%20Description.pdf) | [Download Project Description as Word Document](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Project%20Description.docx)
 
 # Team member
