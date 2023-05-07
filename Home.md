@@ -62,8 +62,8 @@ Xi Zhu(xz79622p@pace.edu)
 # CS692 Deliverables
   ## Presentations (Sprint Reviews)
   ### Sprint 2
-  1a) [Watch Deliverable 2 Presentation Video]() |
-  [Download Deliverable 2 Presentation Video]()
+  1a) [Watch Deliverable 2 Presentation Video](https://youtu.be/4nvjvvNy-3Q) |
+  [Download Deliverable 2 Presentation Video](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Deliverable%202%20Presentation%20Video.mp4)
 
   1b) [Deliverable 2 Presentation Slide as PowerPoint](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Deliverable%202%20Presentation%20Slide.pptx) |
   [Deliverable 2 Presentation Slide as PDF](https://github.com/htmw/2023S-zhu/blob/main/Project%20Documents/Deliverable%202%20Presentation%20Slide.pdf)
